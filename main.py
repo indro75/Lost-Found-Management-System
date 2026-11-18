@@ -6,7 +6,6 @@ from tkinter import ttk, messagebox
 conn = sqlite3.connect("lost_found.db")
 cursor = conn.cursor()
 
-# ---------------- SQL QUERIES ----------------
 
 CREATE_LOST_TABLE = """
 CREATE TABLE IF NOT EXISTS lost_items (
